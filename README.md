@@ -50,10 +50,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
-
-- `Pages/Home.razor` — contains the Syncfusion Blazor DataGrid implementation, custom RowTemplate definition, sample data binding configuration, and row rendering logic.
-
 ## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
