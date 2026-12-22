@@ -4,7 +4,7 @@
 
 This sample demonstrates how to customize the appearance of records in the Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) by using a Row Template. Instead of displaying data using the default row rendering behavior, the DataGrid renders each row through a customized template that allows rich layouts, custom styling, images, and additional business information to be displayed within a single row. This approach is useful when creating card-like row presentations, employee directories, product catalogs, customer profiles, or other scenarios that require enhanced visual representation beyond standard tabular cells.
 
-## Key Features
+## Features
 
 - Uses the Syncfusion Blazor DataGrid component to display structured data.
 - Implements a custom `RowTemplate` to completely control how each data record is rendered.
@@ -18,39 +18,39 @@ This sample demonstrates how to customize the appearance of records in the Syncf
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the solution file `CustomGridRowSample.sln`.
-3. Restore all NuGet packages.
-4. Set the `Server` project as the startup project.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`CustomGridRowSample.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the Server project directory.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CustomGridRowSample.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
-cd Server
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts.
+Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
-
-- `Client/Pages/Index.razor` — contains the Syncfusion Blazor DataGrid implementation, custom RowTemplate definition, sample data binding configuration, and row rendering logic.
-
-## Support and Feedback
+## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
